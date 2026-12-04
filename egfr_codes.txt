@@ -1,0 +1,16 @@
+MedCodeId	Observations	OriginalReadCode	CleansedReadCode	Term	SnomedCTConceptId	SnomedCTDescriptionId	EmisCodeCategoryId
+133205018	11941358	451F	451F.00	Glomerular filtration rate	80274001	133205018	34
+3930331000006111	5	^ESCTGL393033		Glomerular filtration	88024006	145910010	31
+8050441000006118	3	^ESCTGL805044		Glomerular filtration rate calculated by abbreviated Modification of Diet in Renal Disease Study Group calculation	166181000000100	226321000000112	31
+12680441000006113	303221	^ESCT1268044		GFR - glomerular filtration rate	80274001	2773141000000116	34
+8352951000006112	5	^ESCTEG835295		eGFR (estimated glomerular filtration rate) using cystatin C CKD-EPI (Chronic Kidney Disease Epidemiology Collaboration) equation	963601000000106	2455281000000111	31
+8352971000006119	19	^ESCTES835297		Estimated glomerular filtration rate using creatinine Chronic Kidney Disease Epidemiology Collaboration equation	963621000000102	2455171000000119	31
+8352981000006116	70	^ESCTEG835298		eGFR (estimated glomerular filtration rate) using creatinine CKD-EPI (Chronic Kidney Disease Epidemiology Collaboration) equation	963621000000102	2455271000000114	31
+1942831000006114	34167844	451N	451N.00	eGFR (estimated glomerular filtration rate) using creatinine Chronic Kidney Disease Epidemiology Collaboration equation per 1.73 square metres	1011481000000105	2579541000000113	34
+14370991000006118	2	^ESCT1437099		Estimated glomerular filtration rate using creatinine Chronic Kidney Disease Epidemiology Collaboration equation per 1.73 square metres	1011481000000105	1826321000000116	34
+1942821000006111	17608	451M	451M.00	eGFR (estimated glomerular filtration rate) using cystatin C Chronic Kidney Disease Epidemiology Collaboration equation per 1.73 square metres	1011491000000107	2565071000000119	34
+976481000006110	119053264	451E	451E.00	GFR (glomerular filtration rate) calculated by abbreviated Modification of Diet in Renal Disease Study Group calculation	1020291000000106	2569781000000116	34
+1866321000006117	164446	451K	451K.00	Estimated glomerular filtration rate using Chronic Kidney Disease Epidemiology Collaboration formula	857971000000104	2220261000000112	34
+8294821000006118	4209	^ESCTEG829482		eGFR (estimated glomerular filtration rate) using CKD-Epi (Chronic Kidney Disease Epidemiology Collaboration) formula	857971000000104	2221401000000117	34
+12621921000006110	136	^ESCT1262192		Estimated glomerular filtration rate by laboratory calculation	1107411000000104	2771211000000114	31
+12621931000006113	2210	^ESCT1262193		eGFR (estimated glomerular filtration rate) by laboratory calculation	1107411000000104	2771501000000110	31

@@ -1,0 +1,125 @@
+MedCodeId	Observations	OriginalReadCode	CleansedReadCode	Term	SnomedCTConceptId	SnomedCTDescriptionId	EmisCodeCategoryId
+28371017	131	L162-1	L162.11	Albuminuria in pregnancy without hypertension	16756008	28371017	32
+317686015	36187	R1100	R110000	Albuminuria	274769005	410631017	32
+456795013	325471	R1103	R110300	Microalbuminuria	312975006	456794012	32
+1780311019	4129	C10EL	C10EL00	Type 1 diabetes mellitus with persistent microalbuminuria	401110002	1780311019	32
+3515023011	1	^ESCT1165749		Albuminuria grade A2	735623008	3515023011	31
+3515025016	75	^ESCT1165750		Grade A3 albuminuria	735624002	3515025016	27
+3515026015	1	^ESCT1165751		Albuminuria, grade A3	735624002	3515026015	27
+3636267017	71	^ESCT1168910		Persistent albuminuria	762261001	3636267017	20
+928491000006110	108	C10EL-1	C10EL11	Type I diabetes mellitus with persistent microalbuminuria	401110002	1780311019	32
+928561000006118	70514	C10FM	C10FM00	Persistent microalbuminuria associated with type 2 diabetes mellitus	420715001	2967769016	32
+928571000006113	2260	C10FM-1	C10FM11	Type II diabetes mellitus with persistent microalbuminuria	420715001	2967769016	32
+933211000006112	154	C10yz-99	C10yz99	DM + persist microalbuminuria	658061000000102	933211000006112	32
+1940501000006119	5725	1Z1a	1Z1a.00	CKD G4A1 - chronic kidney disease with glomerular filtration rate category G4 and albuminuria category A1	950181000000106	2428021000000111	27
+1940511000006116	7385	1Z1b	1Z1b.00	CKD G4A2 - chronic kidney disease with glomerular filtration rate category G4 and albuminuria category A2	950211000000107	2428091000000114	27
+1940521000006112	6960	1Z1c	1Z1c.00	CKD G4A3 - chronic kidney disease with glomerular filtration rate category G4 and albuminuria category A3	950231000000104	2428141000000115	27
+1940531000006110	625	1Z1d	1Z1d.00	CKD G5A1 - chronic kidney disease with glomerular filtration rate category G5 and albuminuria category A1	950251000000106	2428191000000113	27
+1940541000006117	729	1Z1e	1Z1e.00	CKD G5A2 - chronic kidney disease with glomerular filtration rate category G5 and albuminuria category A2	950291000000103	2428281000000117	27
+1940551000006115	2585	1Z1f	1Z1f.00	CKD G5A3 - chronic kidney disease with glomerular filtration rate category G5 and albuminuria category A3	950311000000102	2428331000000110	27
+1940561000006118	2700	1Z1M	1Z1M.00	CKD G1A1 - chronic kidney disease with glomerular filtration rate category G1 and albuminuria category A1	949401000000103	2426331000000114	27
+1940571000006113	5698	1Z1N	1Z1N.00	CKD G1A2 - chronic kidney disease with glomerular filtration rate category G1 and albuminuria category A2	949421000000107	2426381000000113	27
+1940581000006111	1822	1Z1P	1Z1P.00	CKD G1A3 - chronic kidney disease with glomerular filtration rate category G1 and albuminuria category A3	949481000000108	2426511000000114	27
+1940591000006114	11978	1Z1Q	1Z1Q.00	CKD G2A1 - chronic kidney disease with glomerular filtration rate category G2 and albuminuria category A1	949521000000108	2426601000000111	27
+1940601000006118	12626	1Z1R	1Z1R.00	CKD G2A2 - chronic kidney disease with glomerular filtration rate category G2 and albuminuria category A2	949561000000100	2426691000000116	27
+1940611000006115	2910	1Z1S	1Z1S.00	CKD G2A3 - chronic kidney disease with glomerular filtration rate category G2 and albuminuria category A3	949621000000109	2426821000000118	27
+1940621000006111	71864	1Z1T	1Z1T.00	CKD G3aA1 - chronic kidney disease with glomerular filtration rate category G3a and albuminuria category A1	949881000000106	2427381000000110	27
+1940631000006114	23492	1Z1V	1Z1V.00	CKD G3aA2 - chronic kidney disease with glomerular filtration rate category G3a and albuminuria category A2	949901000000109	2427401000000110	27
+1940641000006116	6593	1Z1W	1Z1W.00	CKD G3aA3 - chronic kidney disease with glomerular filtration rate category G3a and albuminuria category A3	949921000000100	2427451000000111	27
+1940651000006119	25620	1Z1X	1Z1X.00	CKD G3bA1 - chronic kidney disease with glomerular filtration rate category G3b and albuminuria category A1	950061000000103	2427751000000117	27
+1940671000006112	7791	1Z1Z	1Z1Z.00	CKD G3bA3 - chronic kidney disease with glomerular filtration rate category G3b and albuminuria category A3	950101000000101	2427851000000113	27
+5095031000006114	846	^ESCTMI509503		Microalbuminuric diabetic nephropathy	236499007	354506019	32
+6592161000006112	80	^ESCTHY659216		Hypertension with albuminuria	397748008	1777358017	32
+7303881000006118	2	^ESCTMA730388		Macroalbuminuric diabetic nephropathy	445170001	2871571011	32
+8006221000006115	152	^ESCTMI800622		Microalbuminuria due to type 1 diabetes mellitus	18521000119106	3013076012	32
+8027521000006110	3063	^ESCTMI802752		Microalbuminuria due to type 2 diabetes mellitus	90781000119102	3013121015	32
+8345931000006110	4	^ESCTCH834593		Chronic kidney disease with glomerular filtration rate category G3a and albuminuria category A3	949921000000100	2427481000000117	27
+8346001000006110	4	^ESCTCH834600		Chronic kidney disease with glomerular filtration rate category G3b and albuminuria category A1	950061000000103	2427781000000111	27
+8346021000006117	1	^ESCTCH834602		Chronic kidney disease with glomerular filtration rate category G3b and albuminuria category A2	950081000000107	2427831000000118	27
+8346041000006112	2	^ESCTCH834604		Chronic kidney disease with glomerular filtration rate category G3b and albuminuria category A3	950101000000101	2427881000000119	27
+8346151000006113	1	^ESCTCH834615		Chronic kidney disease with glomerular filtration rate category G4 and albuminuria category A3	950231000000104	2428171000000114	27
+8346221000006114	2	^ESCTCH834622		Chronic kidney disease with glomerular filtration rate category G5 and albuminuria category A3	950311000000102	2428361000000117	27
+8437391000006112	2	^ESCTEX843739		Exercise induced microalbuminuria	1064721000000102	2674691000000113	31
+14083811000006118	11290	^ESCT1408381		Persistent microalbuminuria due to type 2 diabetes mellitus	420715001	3800535013	32
+14083901000006110	131	^ESCT1408390		Persistent microalbuminuria due to type 1 diabetes mellitus	421305000	3800538010	32
+14085781000006119	78	^ESCT1408578		Macroalbuminuric nephropathy due to diabetes mellitus	445170001	3800545010	32
+1940661000006117	16798	1Z1Y	1Z1Y.00	CKD G3bA2 - chronic kidney disease with glomerular filtration rate category G3b and albuminuria category A2	950081000000107	2427801000000112	27
+49755019	226787	4678	4678.00	Proteinuria	29738008	49755019	34
+54231015	1261	K136-1	K136.11	Orthostatic proteinuria	32482005	54231015	32
+57049017	871	L16C0	L16C000	Gestational proteinuria	34165000	57049017	32
+304013019	18	K0A4	K0A4.00	Isolated proteinuria with specified morphological lesion	197716006	304013019	32
+305218010	1465	Kyu5G	Kyu5G00	[X]Persistent proteinuria, unspecified	12511000132108	3333571018	32
+306013016	19	L16C1	L16C100	Gestational oedema with proteinuria	199141002	306013016	32
+317685016	101742	R110	R110.00	[D]Proteinuria	29738008	49755019	34
+317687012	856	R1101	R110100	Bence-Jones proteinuria	274771005	410633019	32
+317690018	19462	R110z	R110z00	[D]Proteinuria NOS	29738008	49755019	34
+354509014	1289	K08yA	K08yA00	Proteinuric diabetic nephropathy	236500003	354509014	32
+485237015	822	K136	K136.00	Benign postural proteinuria	32482005	485237015	32
+485238013	154	K136-99	K136.99	Postural proteinuria	32482005	485238013	32
+494622019	1482	L12B	L12B.00	Proteinuric hypertension of pregnancy	398254007	1786188019	32
+62031000006117	1061	D0111	D011100	Vitamin B12 deficiency anaemia due to malabsorption with proteinuria	191142007	293918016	32
+213861000006116	202	L16C	L16C.00	Pregnancy induced oedema+proteinuria without hypertension	199139003	306010018	32
+229791000006112	7634	K190X	K190X00	Persistent proteinuria	12511000132108	3333571018	32
+394551000006114	3	Kyu0D	Kyu0D00	[X]Isolated proteinuria, with oth specif morpholog changes	197679002	303967017	32
+394561000006111	4	Kyu0E	Kyu0E00	[X]Isolated proteinuria, with unspecified morphological changes	390361000000103	891551000000118	32
+403581000006112	32	Lyu1	Lyu1.00	[X]Oedema, proteinuria and hypertensive disorders in pregnancy, childbirth and the puerperium	198609003	305277014	32
+595541000000119	1461	1Z17	1Z17.00	Chronic kidney disease stage 1 with proteinuria	324121000000109	595541000000119	27
+595661000000119	4787	1Z19	1Z19.00	Chronic kidney disease stage 2 with proteinuria	324181000000105	595661000000119	27
+595811000000117	43995	1Z1B	1Z1B.00	Chronic kidney disease stage 3 with proteinuria	324251000000105	595811000000117	27
+595931000000116	22094	1Z1D	1Z1D.00	Chronic kidney disease stage 3A with proteinuria	324311000000101	595931000000116	27
+596051000000115	22305	1Z1F	1Z1F.00	Chronic kidney disease stage 3B with proteinuria	324371000000106	596051000000115	27
+596191000000110	24291	1Z1H	1Z1H.00	Chronic kidney disease stage 4 with proteinuria	324441000000106	596191000000110	27
+596321000000110	6777	1Z1K	1Z1K.00	Chronic kidney disease stage 5 with proteinuria	324501000000107	596321000000110	27
+618391000000118	937	1Z17-1	1Z17.11	CKD stage 1 with proteinuria	324121000000109	618391000000118	27
+618411000000118	2742	1Z19-1	1Z19.11	CKD stage 2 with proteinuria	324181000000105	618411000000118	27
+618431000000114	12504	1Z1B-1	1Z1B.11	CKD stage 3 with proteinuria	324251000000105	618431000000114	27
+618451000000119	7179	1Z1D-1	1Z1D.11	CKD stage 3A with proteinuria	324311000000101	618451000000119	27
+618471000000111	8087	1Z1F-1	1Z1F.11	CKD stage 3B with proteinuria	324371000000106	618471000000111	27
+618491000000110	10632	1Z1H-1	1Z1H.11	CKD stage 4 with proteinuria	324441000000106	618491000000110	27
+618511000000119	3230	1Z1K-1	1Z1K.11	CKD stage 5 with proteinuria	324501000000107	618511000000119	27
+703451000006112	1	K0A47	K0A4700	Isolated proteinuria with specified morphological lesion, diffuse concentric glomerulonephritis	197725000	304022018	32
+704871000006119	2	K0A46	K0A4600	Isolated proteinuria with specified morphological lesion, dense deposit disease	197724001	304021013	32
+710491000006114	6	K0A40	K0A4000	Isolated proteinuria with specified morphological lesion, minor glomerular abnormality	197717002	304014013	32
+712841000006115	2	K0A42	K0A4200	Isolated proteinuria with specified morphological lesion, diffuse membranous glomerulonephritis	197720005	304017018	32
+715441000006113	62	K0A41	K0A4100	Isolated proteinuria with specified morphological lesion, focal and segmental glomerular lesions	197719004	304016010	32
+736981000006111	1	K0A4X	K0A4X00	Isolated proteinuria, with oth specif morpholog changes	197679002	303967017	32
+739121000006119	7	K0A4W	K0A4W00	Isolated proteinuria, with unspecified morpholog changes	390361000000103	891551000000118	32
+742231000006118	1	K0A44	K0A4400	Isolated proteinuria with specified morphological lesion, diffuse endocapillary proliferative glomerulonephritis	197722002	304019015	32
+742241000006111	6	K0A43	K0A4300	Isolated proteinuria with specified morphological lesion, diffuse mesangial proliferative glomerulonephritis	197721009	304018011	32
+745481000006111	4	K0A45	K0A4500	Isolated proteinuria with specified morphological lesion, diffuse mesangiocapillary glomerulonephritis	197723007	304020014	32
+928461000006119	3706	C10EK	C10EK00	Persistent proteinuria associated with type 1 diabetes mellitus	420514000	2967914011	32
+928471000006114	15	C10EK-1	C10EK11	Type I diabetes mellitus with persistent proteinuria	420514000	2967914011	32
+928541000006117	31353	C10FL	C10FL00	Persistent proteinuria associated with type 2 diabetes mellitus	421986006	2967751013	32
+928551000006115	646	C10FL-1	C10FL11	Type II diabetes mellitus with persistent proteinuria	421986006	2967751013	32
+933221000006116	77	C10yz-98	C10yz98	DM + persistent proteinuria	658061000000102	933221000006116	32
+2141241000000119	376	2126A	2126A00	Proteinuria resolved	822431000000106	2141241000000119	27
+2693841000006117	28	^ESCTNE269384		Nephrogenous proteinuria	12178007	20976019	27
+2693851000006115	2	^ESCTRE269385		Renal proteinuria	12178007	20977011	27
+2863201000006112	3	^ESCTHA286320		Haematogenous proteinuria	22794007	481431013	31
+2863221000006119	1	^ESCTHE286322		Hemic proteinuria	22794007	38262016	31
+3063681000006110	11	^ESCTMI306368		Mixed proteinuria	34993002	58392015	27
+3075301000006119	4	^ESCTCA307530		Cardiac proteinuria	35727008	59587014	27
+3255831000006110	3	^ESCTSE325583		Severe proteinuric hypertension of pregnancy	46764007	1494752012	32
+3493411000006111	1	^ESCTRE349341		Residual proteinuria	61135002	101593010	27
+3950561000006110	2	^ESCTTR395056		True proteinuria	89238002	147978013	27
+4795841000006117	9	^ESCTPR479584		Pregnancy-induced oedema and proteinuria without hypertension	199139003	306010018	32
+5028481000006115	49	^ESCTPR502848		Proteinuria of undiagnosed cause	231860006	347441018	32
+5028491000006117	1	^ESCTPR502849		Proteinuria - cause not known	231860006	347440017	32
+5097921000006118	111	^ESCTAS509792		Asymptomatic proteinuria	236720004	354817013	32
+5105201000006119	61	^ESCTMO510520		Moderate proteinuric hypertension of pregnancy	237281009	355624018	32
+5468991000006111	44	^ESCTMI546899		Microproteinuria	263808002	392103012	31
+5481301000006114	312	^ESCTNE548130		Nephrotic range proteinuria	264867001	393369011	27
+5566191000006117	1	^ESCTBE556619		Bence Jones proteinuria	274771005	2476082016	32
+6129701000006117	1	^ESCTRE612970		Recurrent proteinuria	325955007	466106014	31
+7996161000006117	179	^ESCTIS799616		Isolated proteinuria	12491000132101	3333569018	32
+8048421000006113	394	^ESCTPR804842		Proteinuria due to type 2 diabetes mellitus	157141000119108	3013070018	32
+8077141000006113	13	^ESCTPR807714		Proteinuria due to type 1 diabetes mellitus	243421000119104	3013116018	32
+8104161000006117	1	^ESCTCK810416		CKD (chronic kidney disease) stage 2 with proteinuria	324181000000105	1677031000000110	27
+8104231000006115	132	^ESCTCK810423		CKD (chronic kidney disease) stage 3 with proteinuria	324251000000105	1676871000000115	27
+8104301000006115	80	^ESCTCK810430		CKD (chronic kidney disease) stage 3A with proteinuria	324311000000101	1692921000000118	27
+8104381000006112	127	^ESCTCK810438		CKD (chronic kidney disease) stage 3B with proteinuria	324371000000106	1692941000000113	27
+8104451000006111	84	^ESCTCK810445		CKD (chronic kidney disease) stage 4 with proteinuria	324441000000106	1693001000000116	27
+8104511000006111	16	^ESCTCK810451		CKD (chronic kidney disease) stage 5 with proteinuria	324501000000107	1693061000000117	27
+13791991000006116	68	^ESCT1379199		Proteinuric nephropathy due to diabetes mellitus	236500003	3775761019	32
+14083781000006115	112	^ESCT1408378		Persistent proteinuria due to type 1 diabetes mellitus	420514000	3800541018	32
+14084041000006114	2563	^ESCT1408404		Persistent proteinuria due to type 2 diabetes mellitus	421986006	3800543015	32
