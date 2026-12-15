@@ -6,11 +6,11 @@
 library(tidyverse)
 
 # folder for all tables and figures
-out_dir <- "F:/Users/Panke001/T2DM_aurum_sept2026/4_Output/R_tables_30d/"
+out_dir <- "/T2DM_aurum_sept2026/4_Output/R_tables_30d/"
 dir.create(out_dir, showWarnings = FALSE)
 
 # import the dataset, patid as text, empty cells and dots as missing
-t2d <- read.delim("F:/Users/Panke001/T2DM_aurum_sept2026/4_Output/dataset_t2d_final_30d.txt",
+t2d <- read.delim("/T2DM_aurum_sept2026/4_Output/dataset_t2d_final_30d.txt",
                   colClasses = c(patid = "character"),
                   na.strings = c("", ".", "NA"))
 
