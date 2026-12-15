@@ -1,10 +1,10 @@
 *LIBRARY REFERENCES;
-libname raw "F:\Users\Panke001\T2DM_aurum_sept2026\1_Raw_data";
-libname sas "F:\Users\Panke001\T2DM_aurum_sept2026\2_Data_files";
+libname raw "\T2DM_aurum_sept2026\1_Raw_data";
+libname sas "\T2DM_aurum_sept2026\2_Data_files";
 
 *IMPORT CODELIST FROM EXCEL;
 proc import out=sas.medcodes 
-            datafile= "F:\Users\Panke001\T2DM_aurum_sept2026\2_Data_files\CPRD_Aurum_codelist_Monika.xlsx" 
+            datafile= "\T2DM_aurum_sept2026\2_Data_files\CPRD_Aurum_codelist_Monika.xlsx" 
             dbms=excel replace;
      range="CPRD_Aurum_codes$"; 
      getnames=yes;
