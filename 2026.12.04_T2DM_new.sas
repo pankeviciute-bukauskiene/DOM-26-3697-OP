@@ -3,16 +3,16 @@
 /*SECTION 0: SETTINGS AND CODELISTS*/
 
 *project folder, study period and lookback in days for CVD, CKD codes and complications (36500 = whole history);
-%let project = F:\Users\Panke001\T2DM_aurum_sept2026;
+%let project = \T2DM_aurum_sept2026;
 %let study_start = '01JAN2013'd;
 %let study_end = '31DEC2025'd;
 %let dx_lookback = 36500;
 
 *library references;
-libname raw "F:\Users\Panke001\T2DM_aurum_sept2026\1_Raw_data";
-libname sas "F:\Users\Panke001\T2DM_aurum_sept2026\2_Data_files\2.2_SAS";
-libname codes "F:\Users\Panke001\T2DM_aurum_sept2026\2_Data_files\2.1_Codelists";
-libname out "F:\Users\Panke001\T2DM_aurum_sept2026\4_Output";
+libname raw "\T2DM_aurum_sept2026\1_Raw_data";
+libname sas "\T2DM_aurum_sept2026\2_Data_files\2.2_SAS";
+libname codes "\T2DM_aurum_sept2026\2_Data_files\2.1_Codelists";
+libname out "\T2DM_aurum_sept2026\4_Output";
 
 *compress saved tables and show memory use in the log;
 options compress=yes fullstimer;
@@ -24,7 +24,7 @@ quit;
 
 *import medical codes from Excel;
 proc import out=codes.medical_codes 
-            datafile= "F:\Users\Panke001\T2DM_aurum_sept2026\2_Data_files\2.1_Codelists\CPRD_Aurum_codelist_Monika.xlsx" 
+            datafile= "\T2DM_aurum_sept2026\2_Data_files\2.1_Codelists\CPRD_Aurum_codelist_Monika.xlsx" 
             dbms=excel replace;
      range="CPRD_Aurum_codes$"; 
      getnames=yes;
@@ -41,7 +41,7 @@ data codes.albuminuria;
 	informat CleansedReadCode $7.;
 	informat SnomedCTConceptId 30.;
 	informat SnomedCTDescriptionId 30.;
-	infile "F:\Users\Panke001\T2DM_aurum_sept2026\2_Data_files\2.1_Codelists\albuminuria_codebrowser.txt" dsd dlm='09'x firstobs=2 truncover;
+	infile "\T2DM_aurum_sept2026\2_Data_files\2.1_Codelists\albuminuria_codebrowser.txt" dsd dlm='09'x firstobs=2 truncover;
 	input MedcodeId $ Observations OriginalReadCode $ CleansedReadCode $ Term : $150.
 	SnomedCTConceptId SnomedCTDescriptionId EmisCodeCategoryId;
 	format SnomedCTConceptId 30.0;
@@ -55,7 +55,7 @@ data codes.egfr_codes;
 	informat CleansedReadCode $7.;
 	informat SnomedCTConceptId 30.;
 	informat SnomedCTDescriptionId 30.;
-	infile "F:\Users\Panke001\T2DM_aurum_sept2026\2_Data_files\2.1_Codelists\egfr_codes.txt" dsd dlm='09'x firstobs=2 truncover;
+	infile "\T2DM_aurum_sept2026\2_Data_files\2.1_Codelists\egfr_codes.txt" dsd dlm='09'x firstobs=2 truncover;
 	input MedcodeId $ Observations OriginalReadCode $ CleansedReadCode $ Term : $200.
 	SnomedCTConceptId SnomedCTDescriptionId EmisCodeCategoryId;
 	format SnomedCTConceptId 30.0;
@@ -75,7 +75,7 @@ data codes.hba1c_codes;
 	informat CleansedReadCode $7.;
 	informat SnomedCTConceptId 30.;
 	informat SnomedCTDescriptionId 30.;
-	infile "F:\Users\Panke001\T2DM_aurum_sept2026\2_Data_files\2.1_Codelists\HbA1c_codelist_new.txt" dsd dlm='09'x firstobs=2 truncover;
+	infile "\T2DM_aurum_sept2026\2_Data_files\2.1_Codelists\HbA1c_codelist_new.txt" dsd dlm='09'x firstobs=2 truncover;
 	input MedcodeId $ Observations OriginalReadCode $ CleansedReadCode $ Term : $250.
 	SnomedCTConceptId SnomedCTDescriptionId EmisCodeCategoryId;
 	format SnomedCTConceptId 30.0;
@@ -97,7 +97,7 @@ data codes.uacr_codes;
 	informat CleansedReadCode $7.;
 	informat SnomedCTConceptId 30.;
 	informat SnomedCTDescriptionId 30.;
-	infile "F:\Users\Panke001\T2DM_aurum_sept2026\2_Data_files\2.1_Codelists\uacr_codes.txt" dsd dlm='09'x firstobs=2 truncover;
+	infile "\T2DM_aurum_sept2026\2_Data_files\2.1_Codelists\uacr_codes.txt" dsd dlm='09'x firstobs=2 truncover;
 	input MedcodeId $ Observations OriginalReadCode $ CleansedReadCode $ Term : $250.
 	SnomedCTConceptId SnomedCTDescriptionId EmisCodeCategoryId;
 	format SnomedCTConceptId 30.0;
@@ -357,7 +357,7 @@ title;
 
 *save the table as a text file;
 proc export data=out.t2d_patients_per_year
-	outfile="F:\Users\Panke001\T2DM_aurum_sept2026\4_Output\t2d_patients_per_year.txt"
+	outfile="\T2DM_aurum_sept2026\4_Output\t2d_patients_per_year.txt"
 	dbms=dlm
 	replace;
 	delimiter='09'x;
